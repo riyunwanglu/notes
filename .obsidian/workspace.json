@@ -1,0 +1,293 @@
+{
+  "main": {
+    "id": "13560d82e140245f",
+    "type": "split",
+    "children": [
+      {
+        "id": "274e0ef474761cda",
+        "type": "tabs",
+        "children": [
+          {
+            "id": "4bda20aaaabebc66",
+            "type": "leaf",
+            "state": {
+              "type": "markdown",
+              "state": {
+                "file": "内存/内存分配器.md",
+                "mode": "source",
+                "source": false
+              },
+              "icon": "lucide-file",
+              "title": "内存分配器"
+            }
+          },
+          {
+            "id": "224ed0d87f141ad6",
+            "type": "leaf",
+            "state": {
+              "type": "markdown",
+              "state": {
+                "file": "数据库/ClickHouse Cluster.md",
+                "mode": "source",
+                "source": false
+              },
+              "icon": "lucide-file",
+              "title": "ClickHouse Cluster"
+            }
+          },
+          {
+            "id": "c087849615771cec",
+            "type": "leaf",
+            "state": {
+              "type": "markdown",
+              "state": {
+                "file": "内存/内存分配器.md",
+                "mode": "source",
+                "source": false
+              },
+              "icon": "lucide-file",
+              "title": "内存分配器"
+            }
+          },
+          {
+            "id": "152798d4dfba67d0",
+            "type": "leaf",
+            "state": {
+              "type": "markdown",
+              "state": {
+                "file": "数据库/ClickHouse Cluster.md",
+                "mode": "source",
+                "source": false
+              },
+              "icon": "lucide-file",
+              "title": "ClickHouse Cluster"
+            }
+          },
+          {
+            "id": "960188767357c4fc",
+            "type": "leaf",
+            "state": {
+              "type": "markdown",
+              "state": {
+                "file": "内存/内存分配器.md",
+                "mode": "source",
+                "source": false
+              },
+              "icon": "lucide-file",
+              "title": "内存分配器"
+            }
+          },
+          {
+            "id": "3c1ba0d5428708d8",
+            "type": "leaf",
+            "state": {
+              "type": "markdown",
+              "state": {
+                "file": "网络/EPOLL.md",
+                "mode": "source",
+                "source": false
+              },
+              "icon": "lucide-file",
+              "title": "EPOLL"
+            }
+          },
+          {
+            "id": "75d642c0930fc792",
+            "type": "leaf",
+            "state": {
+              "type": "markdown",
+              "state": {
+                "file": "消息队列/ZeroMQ.md",
+                "mode": "source",
+                "source": false
+              },
+              "icon": "lucide-file",
+              "title": "ZeroMQ"
+            }
+          },
+          {
+            "id": "572938f55cc6e280",
+            "type": "leaf",
+            "state": {
+              "type": "markdown",
+              "state": {
+                "file": "内存/内存分配器.md",
+                "mode": "source",
+                "source": false
+              },
+              "icon": "lucide-file",
+              "title": "内存分配器"
+            }
+          }
+        ],
+        "currentTab": 7
+      }
+    ],
+    "direction": "vertical"
+  },
+  "left": {
+    "id": "b4b971c812f825b1",
+    "type": "split",
+    "children": [
+      {
+        "id": "3bfa270c671ba2de",
+        "type": "tabs",
+        "children": [
+          {
+            "id": "e626ba7dc9becc30",
+            "type": "leaf",
+            "state": {
+              "type": "file-explorer",
+              "state": {
+                "sortOrder": "alphabetical",
+                "autoReveal": true
+              },
+              "icon": "lucide-folder-closed",
+              "title": "文件列表"
+            }
+          },
+          {
+            "id": "e4ac63a23b08afcd",
+            "type": "leaf",
+            "state": {
+              "type": "search",
+              "state": {
+                "query": "",
+                "matchingCase": false,
+                "explainSearch": false,
+                "collapseAll": false,
+                "extraContext": false,
+                "sortOrder": "alphabetical"
+              },
+              "icon": "lucide-search",
+              "title": "搜索"
+            }
+          },
+          {
+            "id": "658da3a20aaa7aee",
+            "type": "leaf",
+            "state": {
+              "type": "bookmarks",
+              "state": {},
+              "icon": "lucide-bookmark",
+              "title": "书签"
+            }
+          }
+        ]
+      }
+    ],
+    "direction": "horizontal",
+    "width": 300
+  },
+  "right": {
+    "id": "dce15fac8085073a",
+    "type": "split",
+    "children": [
+      {
+        "id": "05dc53f1433fe306",
+        "type": "tabs",
+        "children": [
+          {
+            "id": "c70988ab4944db48",
+            "type": "leaf",
+            "state": {
+              "type": "backlink",
+              "state": {
+                "file": "内存/内存分配器.md",
+                "collapseAll": false,
+                "extraContext": false,
+                "sortOrder": "alphabetical",
+                "showSearch": false,
+                "searchQuery": "",
+                "backlinkCollapsed": false,
+                "unlinkedCollapsed": true
+              },
+              "icon": "links-coming-in",
+              "title": "内存分配器 的反向链接列表"
+            }
+          },
+          {
+            "id": "813ca0d64b0e91ee",
+            "type": "leaf",
+            "state": {
+              "type": "outgoing-link",
+              "state": {
+                "file": "内存/内存分配器.md",
+                "linksCollapsed": false,
+                "unlinkedCollapsed": true
+              },
+              "icon": "links-going-out",
+              "title": "内存分配器 的出链列表"
+            }
+          },
+          {
+            "id": "fd0e81cab5184bff",
+            "type": "leaf",
+            "state": {
+              "type": "tag",
+              "state": {
+                "sortOrder": "frequency",
+                "useHierarchy": true,
+                "showSearch": false,
+                "searchQuery": ""
+              },
+              "icon": "lucide-tags",
+              "title": "标签"
+            }
+          },
+          {
+            "id": "9d711b55871767b6",
+            "type": "leaf",
+            "state": {
+              "type": "outline",
+              "state": {
+                "file": "内存/内存分配器.md",
+                "followCursor": false,
+                "showSearch": false,
+                "searchQuery": ""
+              },
+              "icon": "lucide-list",
+              "title": "内存分配器 的大纲"
+            }
+          }
+        ]
+      }
+    ],
+    "direction": "horizontal",
+    "width": 300,
+    "collapsed": true
+  },
+  "left-ribbon": {
+    "hiddenItems": {
+      "switcher:打开快速切换": false,
+      "graph:查看关系图谱": false,
+      "canvas:新建白板": false,
+      "daily-notes:打开/创建今天的日记": false,
+      "templates:插入模板": false,
+      "command-palette:打开命令面板": false,
+      "bases:创建新数据库": false
+    }
+  },
+  "active": "572938f55cc6e280",
+  "lastOpenFiles": [
+    "消息队列/ZeroMQ.md",
+    "内存/内存分配器.md",
+    "网络/UDP组播.md",
+    "消息队列/test",
+    "数据结构",
+    "未命名.base",
+    "网络/EPOLL.md",
+    "网络/TCP.md",
+    "消息队列/RabbitMQ.md",
+    "网络",
+    "消息队列",
+    "内存/大页内存.md",
+    "数据库/Redis Cluster.md",
+    "数据库/ClickHouse Cluster.md",
+    "分布式系统",
+    "未命名.canvas",
+    "内存",
+    "未命名 1.base",
+    "数据库"
+  ]
+}
